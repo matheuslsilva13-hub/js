@@ -11,10 +11,10 @@
 **node ex01.js**
 
 ## 📂 Estrutura do Projeto
- **01_EstruturaSequencial: Cálculos matemáticos e operadores básicos.**
+ **lista-01: Cálculos matemáticos e operadores básicos.**
  
- **02_EstruturaDeDecisao: Condicionais e operadores de igualdade estrita (===).**
+ **lista-02: Condicionais e operadores de igualdade estrita (===).**
  
- **03_EstruturaDeRepeticao: Laços de iteração (for, while, do...while).**
+ **lsta-03: Laços de iteração (for, while, do...while).**
 
  
